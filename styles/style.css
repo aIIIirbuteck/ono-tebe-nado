@@ -4,7 +4,7 @@
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
   align-items: center;
-  padding: 92px 50px 96px;
+  padding: 92px 50px 92px;
 }
 
 .header__links-list {
@@ -121,7 +121,7 @@
   border: 1px solid currentColor;
   padding: 12px 32px;
   color: #fff;
-  
+  font-family: Raleway, sans-serif;
   font-weight: 500;
   font-size: 22px;
   line-height: normal;
